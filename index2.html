@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Call Stacks</title>
+    </head>
+    <body>
+        <h1>Callstacks in Js</h1>
+        <p id="demo"></p>
+        <script>
+            //creating function 1
+            function add(a,b){
+                return a+b;
+            }
+            //function 2
+            function average(a,b){
+                return add(a,b)/2;//execute the add function
+            }
+            //display the result
+            var result=average(10,20);
+            document.getElementById("demo").innerHTML=result; var student = {
+                    name: "Jane Doe",
+                    age: 13,
+                    Grade: 6,
+                    School: "ABC School"
+                };
+                //display the info
+                document.getElementById("demo").innerHTML = "Name: " + student.name + "<br>" + "Age:" + student.age + "<br>" + "School:" + student.School + "<br>";
+
+         </script>
+    </body>
+</html>

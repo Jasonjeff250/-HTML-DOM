@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Arrays in Js</title>
+    </head>
+    <body>
+        <h1>Arrays and array methods</h1>
+        <p id="demo"></p>
+        <p id="demo1"></p>
+        <p id="demo2"></p>
+        <script>
+            //creating an array
+            var footballers=["Palmer","Messi", "Arnold","Bellingham", "Cunha"]
+            //display the elements of the array
+            document.getElementById("demo").innerHTML=footballers;
+            //join the elements of an array by using a special character
+            document.getElementById("demo1").innerHTML=footballers.join("$")
+            //remove the array elements
+            document.getElementById("demo2").innerHTML=footballers.pop();
+             var student = {
+                    name: "Jane Doe",
+                    age: 13,
+                    Grade: 6,
+                    School: "ABC School"
+                };
+                //display the info
+                document.getElementById("demo").innerHTML = "Name: " + student.name + "<br>" + "Age:" + student.age + "<br>" + "School:" + student.School + "<br>";
+        </script>
+    </body>
+    
+</html>
